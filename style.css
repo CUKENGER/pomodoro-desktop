@@ -1,0 +1,15 @@
+/* style.css */
+html, body {
+  margin: 0;
+  padding: 0;
+  height: 100%;
+  width: 100%;
+  overflow: hidden;
+  font-family: Inter, sans-serif;
+  background-color: #1e1e2f;
+  color: #fff;
+}
+
+button {
+  cursor: pointer;
+}
